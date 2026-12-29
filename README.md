@@ -1,11 +1,12 @@
-# Bathtub Admirals
+# Bathtub Admirals: The War for the Drain
 
-A two-player, pass-the-device naval guessing game. Rubber ducks, pizza rafts and banana boats battle for control of the bathtub.
+A 3D bath-toy sea battle. Admiral Mallard wants to pull the plug. Sink his captains over five chapters.
 
-Play it in any browser: open `index.html`, or the GitHub Pages link for this repository.
+- Story (solo or two-player co-op), quick battle vs computer, or two players head to head
+- Easy, Normal and Hard; optional First Mate helper
+- Power-ups: Scout Duck, Soap Bomb, Tidal Wave
+- Xbox controllers, touch, mouse and keyboard; full-screen button
 
-- Each captain hides five boats while the other looks away.
-- Take turns tapping the other captain's tub to fire.
-- Sink all five boats to win.
+One self-contained `index.html`.
 
-Personal use only. One self-contained HTML file, no install.
+Source is in `src/`. Build: `npm install three esbuild && node build.js`.
